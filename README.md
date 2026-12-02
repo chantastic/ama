@@ -19,7 +19,7 @@ Anything means *anything*. Personal questions. Money. Work. Life. Code. Whatever
 ### About me
 
 I'm [chantastic](https://twitter.com/chantastic).  
-I host [React Podcast](https://reactpodcast.com), a show about the people and projects of React.  
+I host [React Podcast](https://chantastic.fm), a show about the people and projects of React.  
 I make [programming videos on egghead](https://egghead.io/instructors/michael-chan?af=1x80ad).
 
 
